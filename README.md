@@ -28,7 +28,7 @@ Aplikasi web untuk mengelola arsip dokumen administrasi siswa di SMP 1 Muhammadi
 1. Pasang XAMPP, lalu jalankan Apache dan MySQL.
 2. Clone repositori ke folder `htdocs`:
    ```bash
-   git clone [URL repositori publik] C:/xampp/htdocs/arsip-siswa
+   git clone https://github.com/CindyFatikaSari15/arsip-sekolah.git C:/xampp/htdocs/arsip-siswa
    ```
 3. Buka `http://localhost/phpmyadmin`, buat database `arsip_siswa`, lalu impor `database/arsip_siswa.sql`.
 4. Salin `config/database.example.php` menjadi `config/database.php`, lalu sesuaikan host, user, password, dan nama database.
