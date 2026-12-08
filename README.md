@@ -2,7 +2,7 @@
 
 ## Deskripsi
 
-Aplikasi web untuk menyimpan, mengelola, dan memverifikasi arsip dokumen identitas dan akademik siswa di [Nama Sekolah]. Dokumen disimpan digital dan terpusat, dengan hak akses sesuai peran pengguna: admin, guru wali kelas, dan siswa. Proyek ini dibuat untuk UAS Administrasi Digital, Universitas Lampung, 2026.
+Aplikasi web untuk mengelola arsip dokumen administrasi siswa di SMP 1 Muhammadiyah Negara Batin, yaitu dokumen identitas (akta kelahiran, kartu keluarga, KTP orang tua) dan dokumen akademik (ijazah, rapor, sertifikat). Dokumen disimpan secara digital dan terpusat, dapat dicari dan diverifikasi, serta diakses sesuai peran pengguna: admin, guru wali kelas, dan siswa. Aplikasi ini juga mencatat aktivitas pengguna dan menyediakan backup serta pemulihan data. Proyek ini dibuat untuk UAS Administrasi Digital, Program Studi S-1 Pendidikan Teknologi Informasi, Universitas Lampung, 2026.
 
 ## Teknologi
 
@@ -33,7 +33,7 @@ Aplikasi web untuk menyimpan, mengelola, dan memverifikasi arsip dokumen identit
 3. Buka `http://localhost/phpmyadmin`, buat database `arsip_siswa`, lalu impor `database/arsip_siswa.sql`.
 4. Salin `config/database.example.php` menjadi `config/database.php`, lalu sesuaikan host, user, password, dan nama database.
 5. Pastikan folder `uploads/` dapat ditulis oleh server.
-6. Buka `http://localhost/arsip-siswa` di browser.
+6. Buka `http://localhost/arsip_siswa/` di browser.
 
 ## Penggunaan
 
@@ -41,9 +41,9 @@ Akun demo (data dummy):
 
 | Peran | Username | Password |
 |---|---|---|
-| Admin | [admin_demo] | [password_demo] |
-| Guru | [guru_demo] | [password_demo] |
-| Siswa | [siswa_demo] | [password_demo] |
+| Admin | siqi | siqi1234 |
+| Guru | cindy | cyn123 |
+| Siswa | 012345 | ines123 |
 
 - **Admin:** isi data kelas, guru, siswa, dan kategori dokumen. Verifikasi dokumen lewat menu *Verifikasi Dokumen*, lalu jalankan backup lewat *Backup & Pemulihan*.
 - **Guru:** buka *Data Siswa Kelas*, lalu unggah dokumen lewat *Arsip Dokumen*.
